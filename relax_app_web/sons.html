@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Sons Ambiente</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo-container">
+    <img src="assets/image/logo.svg" alt="Meu Logo" class="logo">
+    <h1>🔊 Sons Ambiente</h1>
+  </div>
+  <nav><a href="index.html">⬅ Voltar</a></nav>
+</header>
+
+<main>
+  <div class="grid">
+    <button class="sound" data-sound="mar">🌊 Ondas</button>
+    <button class="sound" data-sound="chuva">🌧️ Chuva</button>
+    <button class="sound" data-sound="vento">🍃 Vento</button>
+    <button class="sound" data-sound="musica">🎵 Música</button>
+  </div>
+
+  <!-- Áudios -->
+  <audio id="mar" src="assets/sounds/mar.mp3" loop></audio>
+  <audio id="chuva" src="assets/sounds/chuva.mp3" loop></audio>
+  <audio id="vento" src="assets/sounds/vento.mp3" loop></audio>
+  <audio id="musica" src="assets/sounds/musica.mp3" loop></audio>
+</main>
+
+<footer>
+  Projeto Relaxamento
+</footer>
+
+<script src="js/sons.js"></script>
+</body>
+</html>
